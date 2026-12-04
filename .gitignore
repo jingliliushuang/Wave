@@ -1,0 +1,66 @@
+# ==========================================================
+# Unreal Engine 项目忽略规则（UE 5.8 / Wave）
+# 提交内容：Source、Config、*.uproject、必要的 Content 与工具配置
+# ==========================================================
+
+# ---- 引擎/编辑器生成的中间产物 ----
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+
+# ---- 自动生成的工程/解决方案文件 ----
+*.sln
+*.slnx
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+*.code-workspace
+Automation_Wave.sln
+AutoSDK/
+
+# ---- 编译缓存 ----
+*.pdb
+*.obj
+*.o
+*.dll
+*.exe
+*.lib
+*.exp
+*.ilk
+*.idb
+*.pch
+*.dep
+*.resource
+*.manifest
+
+# ---- 系统与编辑器临时文件 ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.log
+*.bak
+*.orig
+
+# ---- 角色资产（模型/动画/蓝图/关卡，无商业授权，禁止入库） ----
+/Content/CharacterAssest/
+/Content/Characters/
+/Content/Hero/
+/Content/ThirdPerson/
+/Content/__ExternalActors__/
+/Content/__ExternalObjects__/
+
+# ---- 本地个人数据 ----
+Config/DefaultEditorPerProjectUserSettings.ini
+Content/Developers/
+Content/Collections/
